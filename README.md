@@ -1,7 +1,7 @@
 # tt-atendimentos
 
 > [!IMPORTANT]
-> **Projeto descontinuado.** O fluxo de atendimentos migrou para o `edupage-automator` (`ifsul/edupage-automator` no workspace). No painel do EduPage, abra **Aulas → Atendimentos** para importar o CSV do Google Forms ou preencher os horários por professor.
+> **Projeto descontinuado.** O fluxo de atendimentos migrou para o [edupage-automator](https://github.com/werlang/edupage-automator). No painel do EduPage, abra **Aulas → Atendimentos** para importar o CSV do Google Forms ou preencher os horários por professor.
 >
 > A documentação abaixo fica como referência histórica.
 

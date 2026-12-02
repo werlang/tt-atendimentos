@@ -1,5 +1,10 @@
 # tt-atendimentos
 
+> [!IMPORTANT]
+> **Projeto descontinuado.** O fluxo de atendimentos migrou para o `edupage-automator` (`ifsul/edupage-automator` no workspace). No painel do EduPage, abra **Aulas → Atendimentos** para importar o CSV do Google Forms ou preencher os horários por professor.
+>
+> A documentação abaixo fica como referência histórica.
+
 Helper project to automate professor schedule generation, lesson creation, and card placement in aSc Timetables (EduPage).
 
 ## Files
